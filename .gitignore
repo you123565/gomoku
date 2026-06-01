@@ -1,0 +1,24 @@
+# Python 编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE 配置文件
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 其他不相关文件
+*.docx
+*.xlsx
+*.txt
+*.json
+*.html
+*.png
+*.exe
